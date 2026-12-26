@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "detectaudit: Paired Stability Audit of Detector and Judge Scores"
+version: 0.1.0
+authors:
+  - family-names: Rangaraju
+    given-names: Prabhu
+    email: prabhu.evals@gmail.com
+license: MIT

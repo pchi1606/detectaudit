@@ -1,0 +1,6 @@
+bibentry(bibtype = "Manual",
+         title = "detectaudit: Paired Stability Audit of Detector and Judge Scores",
+         author = person("Prabhu", "Rangaraju",
+                         email = "prabhu.evals@gmail.com"),
+         year = "2026",
+         note = paste("R package version", meta$Version))

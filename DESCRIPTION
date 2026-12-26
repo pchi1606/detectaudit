@@ -1,0 +1,29 @@
+Package: detectaudit
+Type: Package
+Title: Paired Stability Audit of Detector and Judge Scores
+Version: 0.1.0
+Authors@R: person("Prabhu", "Rangaraju",
+                  email = "prabhu.evals@gmail.com",
+                  role = c("aut", "cre"))
+Description: Paired stability audit of AI text detector and LLM judge
+    scores from a score file, with no detector called and no text needed.
+    Control pairs (identical text rescored) measure resampling verdict
+    flips at user thresholds, which is the primary endpoint. Benign edit
+    pairs are reported as excess flip over the control rate, so
+    resampling noise is not presented as an edit effect. Also reports
+    score drift, Wilson intervals for flip rates, flip rate by
+    reference score distance to threshold, and within class ICC(A,1)
+    absolute agreement reliability. Audit only: it does not detect AI
+    text and provides no evasion or humanising feature. Declared
+    floor R 3.5.0; tested on R 4.3.3 and R 4.5.3, other
+    versions untested.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Language: en-GB
+Depends: R (>= 3.5.0)
+Imports: stats, utils
+Suggests: testthat (>= 3.1.5)
+Config/testthat/edition: 3
+NeedsCompilation: no
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.0

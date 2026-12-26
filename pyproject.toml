@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "detectaudit"
+version = "0.1.0"
+description = "Paired Stability Audit of Detector and Judge Scores: control (resampling) flip, benign edit flip, excess flip, drift, within class ICC(A,1)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Prabhu Rangaraju", email = "prabhu.evals@gmail.com" }]
+keywords = ["llm-judge", "detector", "reliability", "stability", "audit"]
+# Classifiers name only the tested Python version (3.12.3).
+# requires-python is a declared floor; 3.10 and 3.11 are untested.
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.scripts]
+detectaudit = "detectaudit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
